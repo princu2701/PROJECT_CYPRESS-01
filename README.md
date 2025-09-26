@@ -80,7 +80,6 @@ PROJECT_CYPRESS-01/
 - **Cypress** for automation testing  
 - **JavaScript** as programming language  
 - **Page Object Model (POM)** design pattern  
-- **Mochawesome** for reporting  
 - **Node.js & npm** for project setup  
 
 ---
